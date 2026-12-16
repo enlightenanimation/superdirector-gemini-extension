@@ -1,0 +1,11 @@
+{
+  "name": "superdirector",
+  "version": "1.0.0",
+  "description": "AI viral video mass-production infrastructure: Brand DNA, viral outlier research, Canvas creative planning, and Cloud Render Box MCP for Gemini CLI.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "superdirector": {
+      "httpUrl": "https://superdirector.app/mcp"
+    }
+  }
+}
