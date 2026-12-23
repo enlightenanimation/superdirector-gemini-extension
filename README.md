@@ -11,10 +11,6 @@ gemini extensions install https://github.com/enlightenanimation/superdirector-ge
 ## What You Get
 - **Direct OAuth 2.1 Streamable HTTP MCP** (`https://superdirector.app/mcp`) — zero third-party token brokers.
 - **Included `GEMINI.md` Context** (`<400` tokens) enforcing quote-before-run discipline and Brand DNA grounding.
-- **Pair with Top-8 Production Skills:**
-  ```bash
-  npx skills add enlightenanimation/superdirector-skills
-  ```
 - **Self-Hosted Apache-2.0 Engine:** [enlightenanimation/render-box](https://github.com/enlightenanimation/render-box)
 
 ## License
